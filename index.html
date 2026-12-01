@@ -1425,7 +1425,7 @@ function introSound(){const c=acx();if(!c||!sndOn)return;IM=c.createGain();IM.ga
  osc('sine',220,3.4,3,.06,.4);osc('sine',277.2,3.4,3,.045,.4);osc('sine',329.6,3.4,3,.05,.4);
  for(let i=0;i<14;i++)osc('sine',1800+Math.random()*3000,3.6+Math.random()*2.2,.18,.025,.01)}
 function introFade(){try{if(IM&&AC){IM.gain.cancelScheduledValues(AC.currentTime);IM.gain.setTargetAtTime(0,AC.currentTime,.12)}}catch(e){}setTimeout(()=>{try{INODES.forEach(n=>{try{n.stop()}catch(e){}})}catch(e){}INODES=[]},700)}
-function introVid(){if(window._ivp)return window._ivp;return window._ivp=(window.fetch?fetch('clips/intro_aeterna.mp4').then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>(window._ivu=URL.createObjectURL(b))).catch(()=>{window._ivp=null;return null}):Promise.resolve(null))}
+function introVid(){if(window._ivp)return window._ivp;return window._ivp=(window.fetch?fetch('clips/intro_aeterna2.mp4').then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>(window._ivu=URL.createObjectURL(b))).catch(()=>{window._ivp=null;return null}):Promise.resolve(null))}
 function introPlay(){if(!ISEQ||ISEQ.play)return;const u=window._ivu;if(!u){introPlayOld();return}
  ISEQ.play=true;const I=$i('intro'),v=$i('ivid');I.onclick=introSkip;$i('itap').style.display='none';try{$i('idev').style.display='none'}catch(e){}acx();
  const fail=()=>{if(!ISEQ||!ISEQ.vid)return;ISEQ.vid=0;I.classList.remove('vid');ISEQ.play=false;try{v.pause();v.removeAttribute('src');v.load()}catch(e){}introPlayOld()};
@@ -1457,7 +1457,7 @@ function woodSync(x,y,w){try{const mw=document.getElementById('mw'),e=document.g
 function setView(cx,cy,vw){const mp=document.getElementById('map');if(mp._gb){mp._gb=null;window._mapRst&&window._mapRst()}const W0=mp.clientWidth||360,H0=mp.clientHeight||500,asp=W0/H0;G.vcur=[cx,cy,vw];let dx=0,dy=0;try{const I=insets();dx=((W0-I.rt)/2-W0/2);dy=((I.t+(H0-I.bt))/2-H0/2)}catch(e){}const k=vw/W0;mp.setAttribute('viewBox',(cx-vw/2-dx*k)+' '+(cy-vw/asp/2-dy*k)+' '+vw+' '+(vw/asp));woodSync(cx-vw/2-dx*k,cy-vw/asp/2-dy*k,vw)}
 function setView_old(cx,cy,vw){const mp=document.getElementById('map'),asp=((mp.clientWidth)||360)/((mp.clientHeight)||500);G.vcur=[cx,cy,vw];mp.setAttribute('viewBox',(cx-vw/2)+' '+(cy-vw/asp/2)+' '+vw+' '+(vw/asp))}
 /*SV_BEGIN*/
-const APPV='v220';
+const APPV='v221';
 const SKEY='aeterna_save_v1',SK2='aeterna_saves_v2';
 const svRead=()=>{try{const t=localStorage.getItem(SK2),o=t?JSON.parse(t):null;if(o&&Array.isArray(o.s))return o}catch(e){}return {s:[]}};
 const svWrite=o=>{try{localStorage.setItem(SK2,JSON.stringify(o));return true}catch(e){return false}};
