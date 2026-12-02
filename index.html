@@ -1112,7 +1112,7 @@ else if(E.tm=='minhp'&&al.length){const h=nr(ex(al,x=>x.hp,0));tg=K(h.q,h.r)}
 else if(E.tm=='maxbat'&&al.length){const h=nr(ex(al,x=>x.bat,1));tg=K(h.q,h.r)}
 else if(E.tm=='fought'){const f=al.filter(h=>h.fo);if(f.length){const h=nr(f);tg=K(h.q,h.r)}}
 if(!tg){let mx=0;const keys=new Set(Object.keys(G.eco).concat(Object.keys(E.v||{})));keys.forEach(k=>{const e=ecoAt(k,E);if(e>mx&&d[k]!=null)mx=e});
-if(mx>0){let b=null,bd=1e9;keys.forEach(k=>{if(ecoAt(k,E)==mx&&d[k]!=null&&d[k]<bd){bd=d[k];b=k}});if(b&&b!=me)tg=b}
+if(mx>0){let b=null,bd=1e9;keys.forEach(k=>{if(ecoAt(k,E)==mx&&d[k]!=null&&d[k]<bd){bd=d[k];b=k}});if(b&&b!=me){tg=b;if(al.length){const h=nr(al);if(d[K(h.q,h.r)]<=d[b])tg=K(h.q,h.r)}}}
 if(!tg&&al.length){const ms=Math.max(...al.map(h=>h.st)),h=ms>0?nr(al.filter(x=>x.st==ms)):nr(al);tg=K(h.q,h.r)}}
 if(!tg||tg==me)return;const[tq,tr]=tg.split(',').map(Number),d2=bfs(tq,tr,1);let b=null,bd=d2[me];if(bd==null)return;
 for(let i=0;i<6;i++){const c=conn(m.q,m.r,i);if(!c)continue;if(G.tiles[K(c[0],c[1])].sn)continue;const x=d2[K(c[0],c[1])];if(x!=null&&x<bd){bd=x;b=c}}if(b){m.q=b[0];m.r=b[1]}}
@@ -1459,7 +1459,7 @@ function woodSync(x,y,w){try{const mw=document.getElementById('mw'),e=document.g
 function setView(cx,cy,vw){const mp=document.getElementById('map');if(mp._gb){mp._gb=null;window._mapRst&&window._mapRst()}const W0=mp.clientWidth||360,H0=mp.clientHeight||500,asp=W0/H0;G.vcur=[cx,cy,vw];let dx=0,dy=0;try{const I=insets();dx=((W0-I.rt)/2-W0/2);dy=((I.t+(H0-I.bt))/2-H0/2)}catch(e){}const k=vw/W0;mp.setAttribute('viewBox',(cx-vw/2-dx*k)+' '+(cy-vw/asp/2-dy*k)+' '+vw+' '+(vw/asp));woodSync(cx-vw/2-dx*k,cy-vw/asp/2-dy*k,vw)}
 function setView_old(cx,cy,vw){const mp=document.getElementById('map'),asp=((mp.clientWidth)||360)/((mp.clientHeight)||500);G.vcur=[cx,cy,vw];mp.setAttribute('viewBox',(cx-vw/2)+' '+(cy-vw/asp/2)+' '+vw+' '+(vw/asp))}
 /*SV_BEGIN*/
-const APPV='v224';
+const APPV='v225';
 const SKEY='aeterna_save_v1',SK2='aeterna_saves_v2';
 const svRead=()=>{try{const t=localStorage.getItem(SK2),o=t?JSON.parse(t):null;if(o&&Array.isArray(o.s))return o}catch(e){}return {s:[]}};
 const svWrite=o=>{try{localStorage.setItem(SK2,JSON.stringify(o));return true}catch(e){return false}};
