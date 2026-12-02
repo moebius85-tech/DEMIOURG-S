@@ -1097,7 +1097,7 @@ else if(t=='stun'){ring('120,180,255',2.6,30);sp(18,'160,210,255',2.2,28,0,2.4)}
 function dmg(p,n,ig,m){if(!p||p.hp<=0||n<=0)return 0;
 if(!ig&&m&&!p.astroOff&&p.bag.some(c=>c.id=='astro')&&p.hp-n<=0){const cs=Object.keys(G.tiles).filter(k=>G.tiles[k].cube);if(cs.length){const k=cs[ri(cs.length)],[q,r]=k.split(',').map(Number);if(m.l<4){const j=G.mons.indexOf(m);if(j>=0)G.mons.splice(j,1)}Fx('cube',p.q,p.r);p.q=q;p.r=r;p.st=Math.min(10,p.st+1);Fx('cube',q,r);EXL.push("L'Astrolabio della Sorgente salva "+CH[p.i].n+": l'attacco è annullato, il mostro rimosso e l'Eroe si teletrasporta su un Cubo (+1 Stress).");return 0}}
 if(!ig&&!(G.ignU&&(G.en||0)<=G.ignU)&&!p.cz&&p.mod.some(c=>c.n=='Corazza Ablativa')){p.cz=1;n--;if(n<=0)return 0}
-const x=Math.min(n,p.hp);p.hp-=x;p.dm=(p.dm||0)+x;Fx('dmg',p.q,p.r,'-'+x+' PV');clip(p.hp<=0?'down':'dmg',p);return x}
+const x=Math.min(n,p.hp);p.hp-=x;p.dm=(p.dm||0)+x;Fx('dmg',p.q,p.r,'-'+x+' PV');if(p.hp<=0||!(m&&m.l!=null))clip(p.hp<=0?'down':'dmg',p);return x}
 const hdd=(q,r,h)=>hd(q,r,h.q,h.r),ecoAt=(k,E)=>(E&&E.ign?0:(G.eco[k]||0))+((E&&E.v&&E.v[k])||0),extr=(a,f,mx)=>{let b=a[0];for(const h of a){if(mx?f(h)>f(b):f(h)<f(b))b=h}return b};
 function tilesDark(){const o=[];for(const k in G.tiles){if(G.tiles[k].sn||G.tiles[k].dec)continue;const[q,r]=k.split(',').map(Number);if(!lit(q,r))o.push([q,r])}return o}
 function farDark(n,ex){const al=alive(),L=tilesDark().filter(t=>!(ex||[]).some(e=>e[0]==t[0]&&e[1]==t[1])),sc=t=>al.length?Math.min(...al.map(h=>hdd(t[0],t[1],h))):0;L.sort((a,b)=>sc(b)-sc(a)||R()-.5);return L.slice(0,n)}
@@ -1459,7 +1459,7 @@ function woodSync(x,y,w){try{const mw=document.getElementById('mw'),e=document.g
 function setView(cx,cy,vw){const mp=document.getElementById('map');if(mp._gb){mp._gb=null;window._mapRst&&window._mapRst()}const W0=mp.clientWidth||360,H0=mp.clientHeight||500,asp=W0/H0;G.vcur=[cx,cy,vw];let dx=0,dy=0;try{const I=insets();dx=((W0-I.rt)/2-W0/2);dy=((I.t+(H0-I.bt))/2-H0/2)}catch(e){}const k=vw/W0;mp.setAttribute('viewBox',(cx-vw/2-dx*k)+' '+(cy-vw/asp/2-dy*k)+' '+vw+' '+(vw/asp));woodSync(cx-vw/2-dx*k,cy-vw/asp/2-dy*k,vw)}
 function setView_old(cx,cy,vw){const mp=document.getElementById('map'),asp=((mp.clientWidth)||360)/((mp.clientHeight)||500);G.vcur=[cx,cy,vw];mp.setAttribute('viewBox',(cx-vw/2)+' '+(cy-vw/asp/2)+' '+vw+' '+(vw/asp))}
 /*SV_BEGIN*/
-const APPV='v230';
+const APPV='v231';
 const SKEY='aeterna_save_v1',SK2='aeterna_saves_v2';
 const svRead=()=>{try{const t=localStorage.getItem(SK2),o=t?JSON.parse(t):null;if(o&&Array.isArray(o.s))return o}catch(e){}return {s:[]}};
 const svWrite=o=>{try{localStorage.setItem(SK2,JSON.stringify(o));return true}catch(e){return false}};
