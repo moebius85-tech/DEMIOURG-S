@@ -672,7 +672,7 @@ if(tab=='carte'){
    if(t=='m'){bt='<button class=iv-btn data-a=ia data-t=un data-i='+i+(p.bag.length>=3?' disabled':'')+'><span>TOGLI</span></button>';if(p.bag.length>=3)h='Zaino pieno 3/3: libera uno slot prima di togliere un modulo.'}
    else{if(ov)bt+='<button class="iv-btn dg" style="flex:1.3" data-a=ia data-t=dc data-i='+i+'><span>SCARTA QUESTA</span></button>';
     if(md)bt+='<button class="iv-btn pr" data-a=ia data-t=eq data-i='+i+(p.mod.length>=3?' disabled':'')+'><span>EQUIPAGGIA</span></button>';
-    else bt+='<button class="iv-btn pr" data-a=ia data-t=us data-i='+i+'><span>'+(c.id=='astro'?'AUTOMATICA':'USA'+(pa?' · '+pa+' PA':''))+'</span></button>';
+    else bt+='<button class="iv-btn pr" data-a=ia data-t=us data-i='+i+'><span>'+(c.id=='astro'?(p.astroOff?'DISARMATO · ARMA':'ARMATO · DISARMA'):'USA'+(pa?' · '+pa+' PA':''))+'</span></button>';
     if(!ov)bt+='<button class="iv-btn dg" data-a=ia data-t=dc data-i='+i+'><span>SCARTA</span></button>';
     if(md&&p.mod.length>=3)h='Moduli pieni 3/3: togli un modulo per equipaggiare questa carta.'}
    bt+='<button class=iv-btn data-a=zoom data-z='+IVK(c)+'><span>INGRANDISCI</span></button>';
@@ -714,7 +714,7 @@ function pickT(keys,title,cb,lb){PCB={cb,list:keys};asku('<h2>'+title+'</h2><div
 const adjK=(p,own)=>{const o=own?[K(p.q,p.r)]:[];for(let d=0;d<6;d++){const[x,y]=nbk(p.q,p.r,d);if(G.tiles[K(x,y)])o.push(K(x,y))}return o};
 const mIn=(p,r)=>G.mons.filter(x=>r?hd(x.q,x.r,p.q,p.r)<=1:(x.q==p.q&&x.r==p.r));
 function useCard(p,i){const c=p.bag[i],id=c.id,D=EQ[id];if(!D||D.m){logm('Equipaggia questa carta nel Modulo Fisico.');return}
-if(id=='astro'){logm("L'Astrolabio si attiva da solo quando un mostro sta per infliggerti un colpo mortale.");return}
+if(id=='astro'){p.astroOff=!p.astroOff;logm(p.astroOff?"Astrolabio DISARMATO: un colpo mortale non verrà annullato.":"Astrolabio ARMATO: annulla un colpo mortale e ti porta su un Cubo.");return}
 if(p.pa<(D.pa||0)){logm('Servono '+D.pa+' PA.');return}
 const sc=D.t=='cons',fin=()=>{cvItem(c,p);if(FXR[id])Fx(FXR[id],p.q,p.r);p.pa-=D.pa||0;if(sc){const j=p.bag.indexOf(c);if(j>=0)dpush(p.bag.splice(j,1)[0])}},hl=(h,n)=>{const x=Math.min(n,h.mx-h.hp);if(x>0){h.hp+=x;Fx('heal',h.q,h.r,'+'+x+' PV')}},rm=m=>{const j=G.mons.indexOf(m);if(j>=0){G.mons.splice(j,1);Fx('kill',m.q,m.r);mdieC(m);G.lastKill=[m.q,m.r]}},own=G.mons.filter(x=>x.l<4&&x.q==p.q&&x.r==p.r),near=G.mons.filter(x=>x.l<4&&hd(x.q,x.r,p.q,p.r)<=1),d6=1+ri(6),dn=()=>G.P.find(x=>x.hp<=0&&x.q==p.q&&x.r==p.r&&x.i!=p.i);
 const no=t=>{logm(t)};
@@ -743,7 +743,7 @@ case 'crogiolo':{if(p.bat<1)return no('Serve 1 Batteria.');p.bat--;dmg(p,1,1);G.
 case 'frattale':{if(!own.length)return no('Serve un mostro sulla tua tessera.');pickM(own,'Sblocco Biometrico: scegli il mostro',m=>{rm(m);dmg(p,1,1);stIn2(p,2);if(!p.bound){p.bound=1;logm('Frattale Sanguigno: si lega a te, +1 PA a ogni tuo turno futuro.')}logm('Mostro disintegrato (-1 PV, +2 Stress).');fin()});return 'pick'}
 case 'decim':{if(p.bat<2)return no('Servono 2 Batterie.');if(!own.length)return no('Serve un mostro sulla tua tessera.');pickM(own,'Fendente Fuso: scegli il mostro',m=>{p.bat-=2;rm(m);logm('Fendente Fuso: mostro eliminato (-2 Batterie).');fin()});return 'pick'}
 case 'compasso':{own.forEach(rm);G.tiles[K(p.q,p.r)].sn=1;stIn2(p,2);logm('Ridisegno Spaziale: la tessera diventa un santuario (+2 Stress).');fin();break}
-case 'imploso':{own.forEach(rm);adjK(p,1).forEach(k=>{delete G.eco[k]});dmg(p,1,1);logm('Impatto Sismico: mostri sulla tessera eliminati, Eco rimossi (-1 PV).');fin();break}
+case 'imploso':{const zk=adjK(p,1);G.mons.filter(m=>m.l<4&&zk.includes(K(m.q,m.r))).forEach(rm);zk.forEach(k=>{delete G.eco[k]});dmg(p,1,1);logm('Impatto Sismico: mostri eliminati sulla tua tessera e sulle adiacenti (i Guardiani resistono), Eco rimossi (-1 PV).');fin();break}
 case 'sguardo':{G.mons.filter(m=>hd(m.q,m.r,p.q,p.r)<=1).forEach(m=>{m.hp--;m.su=Math.max(m.su||0,1);if(m.hp<=0){rm(m)}});stIn2(p,3);logm('Giudizio: 1 danno e paralisi ai mostri vicini (+3 Stress).');fin();break}
 case 'frammento':{if(!own.length)return no('Serve un mostro sulla tua tessera.');pickM(own,"Annichilimento: scegli il mostro",m=>{window.FCM=m;asku('<h2>Il vuoto esige un sacrificio</h2><button class=go data-a=fcw data-w=b style="width:100%;margin:3px 0" '+(p.bat<1?'disabled':'')+'>Scarta 1 Batteria</button><button class=go data-a=fcw data-w=h style="width:100%;margin:3px 0">Subisci 1 PV inaggirabile</button>');return 'hold'});return 'pick'}
 default:no('Effetto non disponibile.')}}
@@ -1095,7 +1095,7 @@ else if(t=='annih'){sp(30,'255,255,255',3.4,30,0,2.6);ring('255,255,255',3.6,26)
 else if(t=='stun'){ring('120,180,255',2.6,30);sp(18,'160,210,255',2.2,28,0,2.4)}}
 /* ===== MOSTRI ===== */
 function dmg(p,n,ig,m){if(!p||p.hp<=0||n<=0)return 0;
-if(!ig&&m&&p.bag.some(c=>c.id=='astro')&&p.hp-n<=0){const cs=Object.keys(G.tiles).filter(k=>G.tiles[k].cube);if(cs.length){const k=cs[ri(cs.length)],[q,r]=k.split(',').map(Number);if(m.l<4){const j=G.mons.indexOf(m);if(j>=0)G.mons.splice(j,1)}Fx('cube',p.q,p.r);p.q=q;p.r=r;p.st=Math.min(10,p.st+1);Fx('cube',q,r);EXL.push("L'Astrolabio della Sorgente salva "+CH[p.i].n+": l'attacco è annullato, il mostro rimosso e l'Eroe si teletrasporta su un Cubo (+1 Stress).");return 0}}
+if(!ig&&m&&!p.astroOff&&p.bag.some(c=>c.id=='astro')&&p.hp-n<=0){const cs=Object.keys(G.tiles).filter(k=>G.tiles[k].cube);if(cs.length){const k=cs[ri(cs.length)],[q,r]=k.split(',').map(Number);if(m.l<4){const j=G.mons.indexOf(m);if(j>=0)G.mons.splice(j,1)}Fx('cube',p.q,p.r);p.q=q;p.r=r;p.st=Math.min(10,p.st+1);Fx('cube',q,r);EXL.push("L'Astrolabio della Sorgente salva "+CH[p.i].n+": l'attacco è annullato, il mostro rimosso e l'Eroe si teletrasporta su un Cubo (+1 Stress).");return 0}}
 if(!ig&&!(G.ignU&&(G.en||0)<=G.ignU)&&!p.cz&&p.mod.some(c=>c.n=='Corazza Ablativa')){p.cz=1;n--;if(n<=0)return 0}
 const x=Math.min(n,p.hp);p.hp-=x;p.dm=(p.dm||0)+x;Fx('dmg',p.q,p.r,'-'+x+' PV');clip(p.hp<=0?'down':'dmg',p);return x}
 const hdd=(q,r,h)=>hd(q,r,h.q,h.r),ecoAt=(k,E)=>(E&&E.ign?0:(G.eco[k]||0))+((E&&E.v&&E.v[k])||0),extr=(a,f,mx)=>{let b=a[0];for(const h of a){if(mx?f(h)>f(b):f(h)<f(b))b=h}return b};
@@ -1459,7 +1459,7 @@ function woodSync(x,y,w){try{const mw=document.getElementById('mw'),e=document.g
 function setView(cx,cy,vw){const mp=document.getElementById('map');if(mp._gb){mp._gb=null;window._mapRst&&window._mapRst()}const W0=mp.clientWidth||360,H0=mp.clientHeight||500,asp=W0/H0;G.vcur=[cx,cy,vw];let dx=0,dy=0;try{const I=insets();dx=((W0-I.rt)/2-W0/2);dy=((I.t+(H0-I.bt))/2-H0/2)}catch(e){}const k=vw/W0;mp.setAttribute('viewBox',(cx-vw/2-dx*k)+' '+(cy-vw/asp/2-dy*k)+' '+vw+' '+(vw/asp));woodSync(cx-vw/2-dx*k,cy-vw/asp/2-dy*k,vw)}
 function setView_old(cx,cy,vw){const mp=document.getElementById('map'),asp=((mp.clientWidth)||360)/((mp.clientHeight)||500);G.vcur=[cx,cy,vw];mp.setAttribute('viewBox',(cx-vw/2)+' '+(cy-vw/asp/2)+' '+vw+' '+(vw/asp))}
 /*SV_BEGIN*/
-const APPV='v225';
+const APPV='v226';
 const SKEY='aeterna_save_v1',SK2='aeterna_saves_v2';
 const svRead=()=>{try{const t=localStorage.getItem(SK2),o=t?JSON.parse(t):null;if(o&&Array.isArray(o.s))return o}catch(e){}return {s:[]}};
 const svWrite=o=>{try{localStorage.setItem(SK2,JSON.stringify(o));return true}catch(e){return false}};

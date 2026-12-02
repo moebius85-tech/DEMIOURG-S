@@ -3,7 +3,7 @@
 Documento di lavoro: raccoglie tutte le regole **cambiate o chiarite** rispetto al *Manuale operativo* originale (PDF, 13 pagine) e al documento di chiarimenti.
 Ogni modifica di regola nel gioco va scritta qui nello stesso momento. A fine prove, manuale originale + questo registro diventano il manuale definitivo.
 
-Ultimo aggiornamento: gioco **v225** (2 dicembre 2026).
+Ultimo aggiornamento: gioco **v226** (2 dicembre 2026).
 
 ## A. Modifiche alla regola del Movimento dell'Orda (manuale cap. 2, «Il movimento dell'Orda»)
 
@@ -52,10 +52,18 @@ Ultimo aggiornamento: gioco **v225** (2 dicembre 2026).
 - Per aprire il Portale servono 3 Rune (il Codice), non 6 Totem. Un solo tentativo; basta che chi inserisce le 3 Rune sia sul Nucleo.
 - Il Sabotatore vede le 3 Rune corrette a occhi chiusi all'inizio (10 secondi). Il Sabotatore viene assegnato a caso. `tep` (sbirciare una Runa corretta) resta potere d'eccezione.
 
+### Carte chiarite (v226)
+- **Vittoria parziale (1 o 2 Rune su 3):** tutti subiscono −2 PV e +3 Stress; chi arriva a 0 PV o Stress 10 è assimilato. Vincono i Naufraghi se sopravvive almeno un Naufrago onesto; vince il Sabotatore se sopravvive solo lui o nessuno.
+- **Maglio a Implosione** (2 PA, 1 PV): elimina i mostri sulla tua tessera **e sulle adiacenti** (i Guardiani resistono) e rimuove i loro Eco. *(Prima il codice colpiva solo la tua tessera.)*
+- **Esca Acustica** (1 PA): scegli una tessera adiacente senza Eroi, vi metti 2 Eco e i mostri vicini vengono attirati lì.
+- **Astrolabio della Sorgente:** è a scelta del giocatore. Nel gioco si decide in anticipo con un interruttore ARMATO/DISARMATO (di base armato): se armato, al colpo mortale annulla l'attacco, rimuove il mostro e porta l'Eroe su un Cubo (+1 Stress).
+
 ## C. Punti ancora da confermare (non chiudere il manuale prima)
-1. Chi vince il Sabotatore nella vittoria parziale.
-2. Interpretazioni ambigue di alcune carte: Custode dei Glifi (Runa corrotta sbirciata), Il Prezzo del Sangue (danni cumulativi), Santuario (scelta con timer), Astrolabio (automatico), Maglio a Implosione (elimina tutti i mostri sulla tessera), Esca Acustica (tessera propria e adiacenti).
+1. Santuario Etereo: chi sceglie la tessera. La risposta «giocatore interessato» non individua un giocatore (la carta non ne ha uno); oggi nel gioco decide il gruppo entro 30 s, altrimenti il miracolo svanisce.
+2. Custode dei Glifi (Runa corrotta sbirciata) e Il Prezzo del Sangue (danni cumulativi).
+3. Astrolabio: scelta in anticipo (interruttore) o richiesta al momento del colpo mortale.
 3. Ortografia titolo: confermata **DEMIOURGÓS**.
 
 ## D. Cronologia modifiche regole
+- **v226** — Maglio a Implosione colpisce anche le adiacenti; Astrolabio armabile/disarmabile; chiarite vittoria parziale ed Esca Acustica.
 - **v225** — Movimento Orda: a parità di distanza l'Eroe prevale sull'Eco (sezione A).
