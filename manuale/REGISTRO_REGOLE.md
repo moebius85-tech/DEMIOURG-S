@@ -1,0 +1,61 @@
+# DEMIOURGÓS · Il Relitto dell'Abisso — Registro delle regole
+
+Documento di lavoro: raccoglie tutte le regole **cambiate o chiarite** rispetto al *Manuale operativo* originale (PDF, 13 pagine) e al documento di chiarimenti.
+Ogni modifica di regola nel gioco va scritta qui nello stesso momento. A fine prove, manuale originale + questo registro diventano il manuale definitivo.
+
+Ultimo aggiornamento: gioco **v225** (2 dicembre 2026).
+
+## A. Modifiche alla regola del Movimento dell'Orda (manuale cap. 2, «Il movimento dell'Orda»)
+
+| Ver. | Regola | Sostituisce / integra |
+|---|---|---|
+| v225 | **Parità Eco/Eroe.** Se l'Eroe più vicino (non protetto da Silenzio) è alla stessa distanza dell'Eco più forte, o più vicino, il mostro muove verso l'**Eroe**. Se l'Eco è più vicino dell'Eroe, muove verso l'Eco. Un mostro già sulla tessera di un Eroe resta e attacca. | Prima Priorità («i mostri muovono verso la tessera con più Eco»): ora vale solo se l'Eco è più vicino dell'Eroe. Seconda e Terza Priorità invariate. |
+| v225 | Esca, Depistatore e gli altri effetti speciali di movimento restano prioritari su tutto. | — |
+
+**Da riportare nel manuale definitivo:** riscrivere il cap. 2 con l'ordine: (0) effetti speciali/esca, (1) preda a distanza ≤ Eco, (2) Eco, (3) Eroe con più Stress, (4) Eroe più vicino. Controllare anche l'appendice «Parità dei bersagli» (equidistanza tra due Eco o due Eroi con lo stesso Stress: voto in 10 secondi, decide il Primo Giocatore) per coerenza con la nuova regola.
+
+## B. Chiarimenti e decisioni già prese (da integrare nel manuale)
+
+### Combattimento
+- Il colpo riesce con dado + bonus **uguale o superiore** allo Scudo (≥).
+- Il Golia (Scudo 7) non si colpisce a pugno nudo (scelta voluta).
+- I Guardiani dei Totem (Livello IV) sono 6, uno per Totem; restano sulla loro tessera finché non vengono eliminati e si abbattono con **2 colpi** a segno (Scudo 8, oppure 6 dopo il Disinnesto). Sono immuni a rimozione e uccisione immediata.
+- Il Disinnesto (1 PA) spegne il Cubo Viola senza toglierlo: rompe la catena di luce, riapre lo spawn e abbassa lo Scudo del Guardiano a 6. Il Cubo distrutto abbassa ugualmente lo Scudo. L'Innesto (1 PA) riaccende il Cubo e riporta lo Scudo a 8.
+- Guardiani: la goccia in basso è il danno base (1 o 2 PV); la riga con la Luna è l'effetto in Fase Eclissi sulla sua tessera. Mithra-Zael: 1 PV a chi fallisce un attacco contro di lui. Gorr-Balak: in Eclissi 2 PV e sbalza gli Eroi sulla tessera adiacente.
+- Aura di Nekh-Morath: a ogni attacco il giocatore sceglie di pagare 1 Batteria oppure 1 PV. Il Giudizio dello Sguardo del Totem conta come 1 danno (di 2) anche su un Guardiano e la paralisi annulla il suo effetto Eclissi per quel round; usarlo non fa scattare l'Aura.
+- Malus di fuga: +1 Stress per ogni mostro lasciato indietro (esclusi i Guardiani).
+
+### Esplorazione, tessere, corrente
+- La nuova tessera si piazza in qualunque spazio vuoto accanto a quella dell'Eroe, senza collegare i cavi; si può ruotare dopo. Il movimento è libero su qualunque tessera.
+- Al piazzamento si tira sempre il dado: in caso di fallimento si genera Eco.
+- Ruotare una tessera già piazzata costa 1 PA solo se l'Eroe si trova sopra; alla piazzatura la rotazione è gratuita.
+- Torcia: cono di 120° con lo spigolo al centro, rotazione gratuita di turno in qualunque direzione; protegge dallo spawn e toglie il −2 nelle tessere del cono.
+- Innesto: una tessera si illumina solo se esiste un circuito continuo di tessere con Cubo collegate alla Sorgente e i cavi combaciano. Se ruotando l'aggancio non corrisponde, si spegne (rossa).
+- Totem catturato: si disattiva ma, se ha l'Innesto, la corrente continua ad attraversarlo verso il resto della catena. Dalla Sorgente a Totem, navicella e Nucleo tutto deve essere collegato ed elettrificato.
+- Tessere nave: N1–N3 = ingresso interno/esterno + cavi (IC0E0C), N4–N6 = E0CIC0, N7 (Nucleo) = cavi su tutti i lati. La prima tessera piazzata crea la forma bloccata (nucleo al centro, 6 ingressi intorno, ingressi esterni opposti al nucleo); gli slot della nave restano riservati.
+- Azione **Riposa** (v165): 1 PA, una volta per turno, solo su tessera illuminata e senza mostri; recupera 1 Batteria **oppure** 1 PV.
+- Stress (v144): a fine turno −1 Stress se nel turno l'Eroe non ne ha guadagnato.
+
+### Equipaggiamento, zaino, scambio
+- Mazzo Sincronizzazione 87 carte; versioni doppie convivono; bonus dei moduli e delle armi si sommano; le Batterie stanno in 3 slot dedicati.
+- Equipaggiare nel Modulo Fisico: gratuito (0 PA), massimo 3 slot. Parti con 3 PV su 4 slot (il 4° bloccato); l'Esoscheletro lo sblocca (massimo 4). Corazza pesante: 2 PA per movimento ed Esplorazione verso tessere inesplorate. Defibrillatore e Kit Adrenalina rianimano a 0 PA e 0 Batterie.
+- Frammenti Indizio: massimo 4, in slot a scelta, ruotabili di 180° per comporre l'immagine. Lenti: nessun limite. Chi tiene Lenti o Indizi nel Data Mining non scarta più una carta Eclissi. Lenti e Indizi scartati rientrano nel mazzo.
+- **Scambio** (0 PA, stessa tessera): si danno o prendono quante carte si vuole purché l'altro acconsenta. Da un Naufrago a terra si prende ciò che si vuole senza permesso, equipaggiamento compreso; da un compagno in piedi mai gli oggetti equipaggiati.
+- Le Rune catturate (corrette) si conservano nello zaino in una sezione a parte e si scambiano; le Rune corrotte viste col Codice Corrotto si scartano e si ricordano a mente.
+
+### Scansione dei Totem
+- Il d6 si tira per primo: solo con 4–6 parte la sovrapposizione Lente/Enigma; altrimenti si risveglia il Guardiano. Azione di squadra: i 4 Frammenti possono stare su Eroi diversi sulla tessera.
+- Dopo un fallimento Lente e Frammenti vanno negli scarti Sincronizzazione (tornano col rimescolamento). Con il Guardiano già sconfitto un fallimento fa perdere solo la Lente.
+- Indizio sbagliato: la scena parte, costa 2 PA, la Lente è consumata e si sveglia il Guardiano; l'Indizio resta nello zaino. Ogni Indizio sblocca un solo Totem.
+
+### Portale e fine partita
+- Per aprire il Portale servono 3 Rune (il Codice), non 6 Totem. Un solo tentativo; basta che chi inserisce le 3 Rune sia sul Nucleo.
+- Il Sabotatore vede le 3 Rune corrette a occhi chiusi all'inizio (10 secondi). Il Sabotatore viene assegnato a caso. `tep` (sbirciare una Runa corretta) resta potere d'eccezione.
+
+## C. Punti ancora da confermare (non chiudere il manuale prima)
+1. Chi vince il Sabotatore nella vittoria parziale.
+2. Interpretazioni ambigue di alcune carte: Custode dei Glifi (Runa corrotta sbirciata), Il Prezzo del Sangue (danni cumulativi), Santuario (scelta con timer), Astrolabio (automatico), Maglio a Implosione (elimina tutti i mostri sulla tessera), Esca Acustica (tessera propria e adiacenti).
+3. Ortografia titolo: confermata **DEMIOURGÓS**.
+
+## D. Cronologia modifiche regole
+- **v225** — Movimento Orda: a parità di distanza l'Eroe prevale sull'Eco (sezione A).
