@@ -3,7 +3,7 @@
 Documento di lavoro: raccoglie tutte le regole **cambiate o chiarite** rispetto al *Manuale operativo* originale (PDF, 13 pagine) e al documento di chiarimenti.
 Ogni modifica di regola nel gioco va scritta qui nello stesso momento. A fine prove, manuale originale + questo registro diventano il manuale definitivo.
 
-Ultimo aggiornamento: gioco **v232** (2 dicembre 2026).
+Ultimo aggiornamento: gioco **v233** (2 dicembre 2026).
 
 ## A. Modifiche alla regola del Movimento dell'Orda (manuale cap. 2, «Il movimento dell'Orda»)
 
@@ -55,6 +55,7 @@ Ultimo aggiornamento: gioco **v232** (2 dicembre 2026).
 ### Data Mining: Indizi e Lenti (v232)
 - Le carte non scelte tornano **nel mazzo in posizione casuale** se sono Frammenti Indizio, Lenti o Lenti Traforate (le altre carte Equipaggiamento vanno negli scarti). Nel gioco i Frammenti sono sempre 24 (6 Indizi × 4 pezzi), le Lenti 12 (2 per sagoma) e le carte Lenti Traforate 12.
 - **Lenti esaurite:** se non ci sono più Lenti disponibili (tutte in mano ai giocatori), una carta Lenti Traforate non si può pescare: viene rimessa nel mazzo e se ne pesca subito un'altra, così l'azione non va a vuoto.
+- **Rimescolo degli scarti:** quando nel mazzo Sincronizzazione restano meno di 3 carte Equipaggiamento, gli scarti si rimescolano nel mazzo. (Prima restavano negli scarti finché il mazzo non era del tutto vuoto, cosa che non accadeva mai perché Frammenti e Lenti tornano sempre nel mazzo: dopo poche pescate il mazzo conteneva solo Indizi e Lenti.)
 - A ogni inizio round e a ogni scelta di Data Mining il gioco verifica che tutte le carte indizio esistano e rimette nel mazzo quelle mancanti.
 
 ### Carte chiarite (v226)
@@ -70,6 +71,7 @@ Ultimo aggiornamento: gioco **v232** (2 dicembre 2026).
 3. Ortografia titolo: confermata **DEMIOURGÓS**.
 
 ## D. Cronologia modifiche regole
+- **v233** — Data Mining: gli scarti tornano nel mazzo quando restano meno di 3 carte Equipaggiamento.
 - **v232** — Data Mining: Lenti Traforate non pescabili a Lenti esaurite; verifica automatica dei 24 Frammenti e delle Lenti.
 - **v226** — Maglio a Implosione colpisce anche le adiacenti; Astrolabio armabile/disarmabile; chiarite vittoria parziale ed Esca Acustica.
 - **v225** — Movimento Orda: a parità di distanza l'Eroe prevale sull'Eco (sezione A).
