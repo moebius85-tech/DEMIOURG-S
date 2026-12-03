@@ -64,13 +64,16 @@ Ultimo aggiornamento: gioco **v233** (2 dicembre 2026).
 - **Esca Acustica** (1 PA): scegli una tessera adiacente senza Eroi, vi metti 2 Eco e i mostri vicini vengono attirati lì.
 - **Astrolabio della Sorgente:** è a scelta del giocatore. Nel gioco si decide in anticipo con un interruttore ARMATO/DISARMATO (di base armato): se armato, al colpo mortale annulla l'attacco, rimuove il mostro e porta l'Eroe su un Cubo (+1 Stress).
 
-## C. Punti ancora da confermare (non chiudere il manuale prima)
-1. Santuario Etereo: chi sceglie la tessera. La risposta «giocatore interessato» non individua un giocatore (la carta non ne ha uno); oggi nel gioco decide il gruppo entro 30 s, altrimenti il miracolo svanisce.
-2. Custode dei Glifi (Runa corrotta sbirciata) e Il Prezzo del Sangue (danni cumulativi).
-3. Astrolabio: scelta in anticipo (interruttore) o richiesta al momento del colpo mortale.
-3. Ortografia titolo: confermata **DEMIOURGÓS**.
+## C. Punti chiusi su delega dell'autore (2026-12-03)
+Principio: una sola regola per tavolo reale e videogame; il videogame la automatizza, al tavolo si gioca a voce.
+1. **Santuario Etereo**: sceglie la tessera il giocatore che ha pescato la carta Evento, tra le tessere illuminate da un Cubo (come da carta). Tavolo: nessun timer, può sentire il gruppo ma decide lui. Videogame: tocca la tessera, senza timer né voto di gruppo. Se nessuna tessera è valida, il miracolo svanisce. Sostituisce «unanimità del gruppo entro 30 s».
+2. **Custode dei Glifi**: confermato com'è nel gioco. Un Errante di Livello II custodisce il segreto; chi lo sconfigge sbircia in segreto 1 Runa corrotta (non fa parte del Codice), che viene eliminata. Videogame: schermata «passa il telefono», visibile solo a lui.
+3. **Il Prezzo del Sangue**: confermato com'è nel gioco. «Il più ferito» è l'Eroe con più danni subiti cumulativi in tutta la partita (non i PV attuali). Attira un Errante di Livello I, o di Livello II se quell'Eroe è a 1 PV (Stato Critico).
+4. **Astrolabio della Sorgente**: a scelta del giocatore. Tavolo: lo dichiara a voce al colpo mortale. Videogame: la scelta è anticipata con l'interruttore ARMATO/DISARMATO (di base armato), perché i colpi si risolvono in automatico. Effetto invariato: attacco annullato, mostro rimosso, Eroe su un Cubo (+1 Stress).
+5. Ortografia titolo: confermata **DEMIOURGÓS**.
 
 ## D. Cronologia modifiche regole
+- **v234** — Santuario Etereo: sceglie la tessera chi ha pescato la carta (niente più voto di gruppo né timer di 30 s). Confermati Custode dei Glifi, Prezzo del Sangue (danni cumulativi) e Astrolabio (interruttore armato/disarmato; al tavolo si dichiara a voce).
 - **v233** — Data Mining: gli scarti tornano nel mazzo quando restano meno di 3 carte Equipaggiamento.
 - **v232** — Data Mining: Lenti Traforate non pescabili a Lenti esaurite; verifica automatica dei 24 Frammenti e delle Lenti.
 - **v226** — Maglio a Implosione colpisce anche le adiacenti; Astrolabio armabile/disarmabile; chiarite vittoria parziale ed Esca Acustica.
