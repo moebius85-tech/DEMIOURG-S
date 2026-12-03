@@ -3,16 +3,37 @@
 Documento di lavoro: raccoglie tutte le regole **cambiate o chiarite** rispetto al *Manuale operativo* originale (PDF, 13 pagine) e al documento di chiarimenti.
 Ogni modifica di regola nel gioco va scritta qui nello stesso momento. A fine prove, manuale originale + questo registro diventano il manuale definitivo.
 
-Ultimo aggiornamento: gioco **v233** (2 dicembre 2026).
+Ultimo aggiornamento: gioco **v235** (3 dicembre 2026).
 
-## A. Modifiche alla regola del Movimento dell'Orda (manuale cap. 2, «Il movimento dell'Orda»)
+## A. Movimento dell'Orda e parità dei bersagli (manuale cap. 7, par. 2 «Il movimento dell'Orda» e cap. 10, F.A.Q. 1 «Logica dell'Orda e parità dei bersagli»)
+
+*Nota: fino alla v234 questa sezione citava per errore il «cap. 2»; nel manuale originale il cap. 2 è la Componentistica.*
 
 | Ver. | Regola | Sostituisce / integra |
 |---|---|---|
 | v225 | **Parità Eco/Eroe.** Se l'Eroe più vicino (non protetto da Silenzio) è alla stessa distanza dell'Eco più forte, o più vicino, il mostro muove verso l'**Eroe**. Se l'Eco è più vicino dell'Eroe, muove verso l'Eco. Un mostro già sulla tessera di un Eroe resta e attacca. | Prima Priorità («i mostri muovono verso la tessera con più Eco»): ora vale solo se l'Eco è più vicino dell'Eroe. Seconda e Terza Priorità invariate. |
 | v225 | Esca, Depistatore e gli altri effetti speciali di movimento restano prioritari su tutto. | — |
+| v235 | **Parità dei bersagli: decide il Primo Giocatore** del round (approvato dall'autore). Tavolo: lo dichiara a voce. Videogame: il gioco si ferma, il Primo Giocatore riceve il telefono e tocca la tessera verso cui va il mostro. | Cap. 10, F.A.Q. 1: «10 secondi per votare all'unanimità, altrimenti decide il Primo Giocatore». Prima il videogame sceglieva da solo (ordine di seduta o a caso). |
+| v235 | **Stress pari:** tra Eroi con lo stesso Stress più alto il mostro va verso il più vicino; c'è parità solo se sono anche alla stessa distanza. *(Su delega dell'autore: era già così nel gioco.)* | Cap. 10, F.A.Q. 1 (lo Stress pari bastava per la parità). |
+| v235 | **Santuario:** il mostro aggira il Santuario se c'è un'altra strada; se la preda si raggiunge solo attraversandolo, avanza verso di lei e si ferma davanti al Santuario. Una preda dentro o dietro un Santuario resta un bersaglio. *(Su delega dell'autore, come nel manuale originale cap. 10, F.A.Q. 4.)* | Prima il videogame ignorava le prede irraggiungibili e sceglieva un altro bersaglio, o restava fermo. |
+| v235 | **Mostro già sull'Eco più forte:** il rumore è raggiunto, quindi il mostro passa alle priorità successive e va verso la preda (confermato dall'autore). | Integra la Prima Priorità. |
 
-**Da riportare nel manuale definitivo:** riscrivere il cap. 2 con l'ordine: (0) effetti speciali/esca, (1) preda a distanza ≤ Eco, (2) Eco, (3) Eroe con più Stress, (4) Eroe più vicino. Controllare anche l'appendice «Parità dei bersagli» (equidistanza tra due Eco o due Eroi con lo stesso Stress: voto in 10 secondi, decide il Primo Giocatore) per coerenza con la nuova regola.
+### Testo per il manuale definitivo — cap. 7, par. 2 «Il movimento dell'Orda» (v235)
+Tutti i Mostri Erranti e i Golia sulla mappa si muovono di **1 tessera** verso la preda, salvo che la carta Eclissi indichi più passi. La distanza si conta in tessere lungo il percorso più breve che il mostro può fare, aggirando i Santuari. Per ogni mostro controllate le priorità in ordine e seguite la prima che vale:
+0. **Priorità Assoluta (Gli Inganni).** Un'esca attiva (Esca Acustica, Depistatore) o un bersaglio indicato dalla carta Eclissi (il Cubo più vicino, l'Eroe con meno PV o con più Batterie, chi ha combattuto, lontano dagli Eroi) vale sopra tutto.
+1. **Prima Priorità (La Preda a Portata).** Se l'Eroe più vicino è alla stessa distanza della tessera con più Eco, o più vicino, il mostro punta l'Eroe.
+2. **Seconda Priorità (Il Rumore).** Altrimenti va verso la tessera con il maggior numero di Segnalini Eco. Se è già su quella tessera, passa alla priorità successiva.
+3. **Terza Priorità (La Paura).** Se non ci sono Eco, punta l'Eroe con lo Stress più alto; se sono più d'uno, il più vicino.
+4. **Quarta Priorità (La Vicinanza).** Se nessuno è stressato, punta l'Eroe più vicino.
+
+Non sono prede gli Eroi a terra (0 PV) e quelli protetti da Silenzio assoluto finché dura l'effetto. Il mostro che è già sulla tessera di un Eroe resta lì e attacca. Le sentinelle del Prezzo del Sangue restano sul Totem. Eccezione Assoluta: i Guardiani dei Totem di Livello IV non si muovono mai dalla tessera in cui sono stati evocati.
+
+### Testo per il manuale definitivo — cap. 10, F.A.Q. 1 «Logica dell'Orda e parità dei bersagli» (v235)
+**Caso (Parità):** un mostro ha più bersagli ugualmente validi per la stessa priorità: due o più tessere con lo stesso numero di Eco alla stessa distanza, oppure due o più Eroi con lo stesso Stress (o, senza Stress, alla stessa distanza) e alla stessa distanza dal mostro. La vicinanza risolve prima quasi tutti i casi.
+**Risoluzione:** decide il **Primo Giocatore** del round, senza voto e senza timer. Al tavolo lo dichiara a voce; nel videogame tocca la tessera. Il segnalino Primo Giocatore passa a sinistra dopo ogni Eclissi, quindi la responsabilità ruota tra tutti.
+
+### Testo per il manuale definitivo — cap. 10, F.A.Q. 4 «Status Santuario» (precisazione v235)
+Se l'unica strada verso la preda passa per un Santuario, il mostro avanza il più possibile verso di lei e si ferma davanti al Santuario; la preda resta comunque il suo bersaglio.
 
 ## B. Chiarimenti e decisioni già prese (da integrare nel manuale)
 
@@ -73,6 +94,7 @@ Principio: una sola regola per tavolo reale e videogame; il videogame la automat
 5. Ortografia titolo: confermata **DEMIOURGÓS**.
 
 ## D. Cronologia modifiche regole
+- **v235** — Movimento Orda: le parità di bersaglio le decide il Primo Giocatore (il gioco si ferma e chiede); a Stress pari va verso il più vicino; il Santuario si aggira e, se blocca l'unica strada, il mostro si ferma davanti senza cambiare preda; corretto il riferimento al capitolo (cap. 7 e cap. 10, non cap. 2).
 - **v234** — Santuario Etereo: sceglie la tessera chi ha pescato la carta (niente più voto di gruppo né timer di 30 s). Confermati Custode dei Glifi, Prezzo del Sangue (danni cumulativi) e Astrolabio (interruttore armato/disarmato; al tavolo si dichiara a voce).
 - **v233** — Data Mining: gli scarti tornano nel mazzo quando restano meno di 3 carte Equipaggiamento.
 - **v232** — Data Mining: Lenti Traforate non pescabili a Lenti esaurite; verifica automatica dei 24 Frammenti e delle Lenti.
