@@ -3,7 +3,7 @@
 Documento di lavoro: raccoglie tutte le regole **cambiate o chiarite** rispetto al *Manuale operativo* originale (PDF, 13 pagine) e al documento di chiarimenti.
 Ogni modifica di regola nel gioco va scritta qui nello stesso momento. A fine prove, manuale originale + questo registro diventano il manuale definitivo.
 
-Ultimo aggiornamento: gioco **v235** (3 dicembre 2026).
+Ultimo aggiornamento: gioco **v236** (3 dicembre 2026).
 
 ## A. Movimento dell'Orda e parità dei bersagli (manuale cap. 7, par. 2 «Il movimento dell'Orda» e cap. 10, F.A.Q. 1 «Logica dell'Orda e parità dei bersagli»)
 
@@ -92,8 +92,10 @@ Principio: una sola regola per tavolo reale e videogame; il videogame la automat
 3. **Il Prezzo del Sangue**: confermato com'è nel gioco. «Il più ferito» è l'Eroe con più danni subiti cumulativi in tutta la partita (non i PV attuali). Attira un Errante di Livello I, o di Livello II se quell'Eroe è a 1 PV (Stato Critico).
 4. **Astrolabio della Sorgente**: a scelta del giocatore. Tavolo: lo dichiara a voce al colpo mortale. Videogame: la scelta è anticipata con l'interruttore ARMATO/DISARMATO (di base armato), perché i colpi si risolvono in automatico. Effetto invariato: attacco annullato, mostro rimosso, Eroe su un Cubo (+1 Stress).
 5. Ortografia titolo: confermata **DEMIOURGÓS**.
+6. **Carezza della Sorgente** (v236, approvato dall'autore): se più Eroi hanno i PV più bassi, decide il **Primo Giocatore** (chi ha pescato la carta) chi riceve 1 PV. Tavolo: lo dichiara a voce. Videogame: riceve il telefono e tocca il nome, senza timer. Sostituisce «il gruppo vota entro 10 secondi, altrimenti l'effetto svanisce». Stessa regola della parità dei bersagli (sezione A).
 
 ## D. Cronologia modifiche regole
+- **v236** — Carezza della Sorgente: a parità di PV più bassi decide il Primo Giocatore (niente più voto di gruppo né timer di 10 s).
 - **v235** — Movimento Orda: le parità di bersaglio le decide il Primo Giocatore (il gioco si ferma e chiede); a Stress pari va verso il più vicino; il Santuario si aggira e, se blocca l'unica strada, il mostro si ferma davanti senza cambiare preda; corretto il riferimento al capitolo (cap. 7 e cap. 10, non cap. 2).
 - **v234** — Santuario Etereo: sceglie la tessera chi ha pescato la carta (niente più voto di gruppo né timer di 30 s). Confermati Custode dei Glifi, Prezzo del Sangue (danni cumulativi) e Astrolabio (interruttore armato/disarmato; al tavolo si dichiara a voce).
 - **v233** — Data Mining: gli scarti tornano nel mazzo quando restano meno di 3 carte Equipaggiamento.
