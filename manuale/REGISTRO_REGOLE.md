@@ -3,7 +3,7 @@
 Documento di lavoro: raccoglie tutte le regole **cambiate o chiarite** rispetto al *Manuale operativo* originale (PDF, 13 pagine) e al documento di chiarimenti.
 Ogni modifica di regola nel gioco va scritta qui nello stesso momento. A fine prove, manuale originale + questo registro diventano il manuale definitivo.
 
-Ultimo aggiornamento: gioco **v236** (3 dicembre 2026).
+Ultimo aggiornamento: gioco **v239** (23 dicembre 2026).
 
 ## A. Movimento dell'Orda e parità dei bersagli (manuale cap. 7, par. 2 «Il movimento dell'Orda» e cap. 10, F.A.Q. 1 «Logica dell'Orda e parità dei bersagli»)
 
@@ -79,6 +79,14 @@ Se l'unica strada verso la preda passa per un Santuario, il mostro avanza il pi�
 - **Rimescolo degli scarti:** quando nel mazzo Sincronizzazione restano meno di 3 carte Equipaggiamento, gli scarti si rimescolano nel mazzo. (Prima restavano negli scarti finché il mazzo non era del tutto vuoto, cosa che non accadeva mai perché Frammenti e Lenti tornano sempre nel mazzo: dopo poche pescate il mazzo conteneva solo Indizi e Lenti.)
 - A ogni inizio round e a ogni scelta di Data Mining il gioco verifica che tutte le carte indizio esistano e rimette nel mazzo quelle mancanti.
 
+### Mazzo Sincronizzazione e numero di giocatori (v239, IN PROVA — approvata da Leonardo il 2026-12-23)
+- Composizione: 87 carte = **51 equipaggiamenti** (6 armi, 16 potenziamenti, 18 consumabili, 11 reliquie) + **12 Lenti Traforate** + **24 Frammenti Indizio**.
+- **5 o 6 giocatori:** tutte le 87 carte.
+- **3 o 4 giocatori** (e la prova a 2): si tolgono le **seconde versioni** delle 10 carte doppie → **77 carte** (41 equipaggiamenti + 36 carte missione, che passano dal 41% al 47% del mazzo). Al tavolo queste 10 carte avranno un bollino **«5+»**.
+- Le 10 carte con bollino «5+» (si tiene l'altra versione): Filtro Sinaptico (riduce gli incrementi di Stress) · Servomotore Articolare (Voltarsi/Rotazione a 0 PA) · Corazza Ablativa pesante · Kit Adrenalina (Stress −d6) · Siero Sperimentale (2ª copia) · Iper-Stimolante (Stress −d6 e +1 PA) · Ricarica Batteria (tutte le Batterie) · Campo di Stasi con dado · Soppressore Sonico con dado · Esca Acustica «Depistatore».
+- Restano sempre tutte le armi, le reliquie e tutte le carte missione.
+- Motivo: in 3 si giocano al massimo 30 round (90 turni) contro i 45 round (270 turni) in 6, ma la squadra deve sempre trovare 3 Indizi completi e le Lenti: in pochi il gioco risultava molto più difficile.
+
 ### Carte chiarite (v226)
 - **Vittoria parziale (1 o 2 Rune su 3):** tutti subiscono −2 PV e +3 Stress; chi arriva a 0 PV o Stress 10 è assimilato. Vincono i Naufraghi se sopravvive almeno un Naufrago onesto; vince il Sabotatore se sopravvive solo lui o nessuno.
 - **Maglio a Implosione** (2 PA, 1 PV): elimina i mostri sulla tua tessera **e sulle adiacenti** (i Guardiani resistono) e rimuove i loro Eco. *(Prima il codice colpiva solo la tua tessera.)*
@@ -95,6 +103,7 @@ Principio: una sola regola per tavolo reale e videogame; il videogame la automat
 6. **Carezza della Sorgente** (v236, approvato dall'autore): se più Eroi hanno i PV più bassi, decide il **Primo Giocatore** (chi ha pescato la carta) chi riceve 1 PV. Tavolo: lo dichiara a voce. Videogame: riceve il telefono e tocca il nome, senza timer. Sostituisce «il gruppo vota entro 10 secondi, altrimenti l'effetto svanisce». Stessa regola della parità dei bersagli (sezione A).
 
 ## D. Cronologia modifiche regole
+- **v239** — Mazzo Sincronizzazione: in 3-4 giocatori si tolgono le 10 seconde copie con bollino «5+» (77 carte); in 5-6 tutte le 87 (regola in prova).
 - **v236** — Carezza della Sorgente: a parità di PV più bassi decide il Primo Giocatore (niente più voto di gruppo né timer di 10 s).
 - **v235** — Movimento Orda: le parità di bersaglio le decide il Primo Giocatore (il gioco si ferma e chiede); a Stress pari va verso il più vicino; il Santuario si aggira e, se blocca l'unica strada, il mostro si ferma davanti senza cambiare preda; corretto il riferimento al capitolo (cap. 7 e cap. 10, non cap. 2).
 - **v234** — Santuario Etereo: sceglie la tessera chi ha pescato la carta (niente più voto di gruppo né timer di 30 s). Confermati Custode dei Glifi, Prezzo del Sangue (danni cumulativi) e Astrolabio (interruttore armato/disarmato; al tavolo si dichiara a voce).
